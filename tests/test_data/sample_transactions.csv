@@ -1,0 +1,16 @@
+timestamp,amount,currency,category,description,external_id
+2024-01-15T10:30:00Z,125.50,USD,Food & Dining,Restaurant lunch,TXN001
+2024-01-15T14:00:00Z,45.99,USD,Shopping,Online purchase,TXN002
+2024-01-16T09:00:00Z,3500.00,USD,Housing,Monthly rent,TXN003
+2024-01-16T11:30:00Z,89.99,USD,Utilities,Internet bill,TXN004
+2024-01-17T08:00:00Z,5000.00,USD,Income,Salary deposit,TXN005
+2024-01-17T16:00:00Z,250.00,USD,Healthcare,Doctor visit,TXN006
+2024-01-18T20:00:00Z,15.99,USD,Entertainment,Movie ticket,TXN007
+2024-01-18T23:30:00Z,75000.00,USD,Transfers,Large wire transfer,TXN008
+2024-01-19T02:00:00Z,49999.00,USD,Investments,Suspicious trade,TXN009
+2024-01-19T03:00:00Z,48500.00,USD,Transfers,Rapid succession,TXN010
+2024-01-20T10:00:00Z,12.50,USD,Food & Dining,Coffee shop,TXN011
+2024-01-20T14:30:00Z,199.99,USD,Shopping,Electronics,TXN012
+2024-01-21T09:00:00Z,55.00,USD,Transportation,Gas station,TXN013
+2024-01-21T18:00:00Z,120.00,USD,Subscriptions,Annual software,TXN014
+2024-01-22T11:00:00Z,8500.00,USD,Insurance,Premium payment,TXN015

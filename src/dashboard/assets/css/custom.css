@@ -1,0 +1,98 @@
+/* Custom CSS overrides for the AI Audit System dashboard */
+
+/* Dark theme base */
+.stApp {
+    background-color: #0f172a;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    padding: 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid #334155;
+}
+
+div[data-testid="stMetric"] label {
+    color: #94a3b8 !important;
+    font-size: 0.85rem;
+}
+
+div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+    color: #f1f5f9 !important;
+    font-weight: 700;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background-color: #1e293b;
+    border-right: 1px solid #334155;
+}
+
+section[data-testid="stSidebar"] .stButton button {
+    text-align: left;
+    justify-content: flex-start;
+    border: none;
+    background: transparent;
+    color: #cbd5e1;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.2s;
+}
+
+section[data-testid="stSidebar"] .stButton button:hover {
+    background: #334155;
+    color: #f1f5f9;
+}
+
+/* Data tables */
+div[data-testid="stDataFrame"] {
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+/* Alert badges */
+.risk-badge {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.risk-low { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
+.risk-medium { background: rgba(245, 158, 11, 0.2); color: #f59e0b; }
+.risk-high { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+.risk-critical { background: rgba(220, 38, 38, 0.2); color: #dc2626; }
+
+/* KPI card */
+.kpi-card {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    border: 1px solid #334155;
+    border-radius: 0.75rem;
+    padding: 1.25rem;
+    text-align: center;
+}
+
+.kpi-card .kpi-value {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #f1f5f9;
+}
+
+.kpi-card .kpi-label {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-top: 0.25rem;
+}
+
+/* Tabs */
+div[data-testid="stTabs"] button {
+    color: #94a3b8 !important;
+}
+
+div[data-testid="stTabs"] button[aria-selected="true"] {
+    color: #3b82f6 !important;
+    border-bottom-color: #3b82f6 !important;
+}

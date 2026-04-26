@@ -1,0 +1,26 @@
+name: CD
+
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and push Docker images
+        run: |
+          echo "Build step: docker build & push to your registry"
+          echo "Deploy step: kubectl apply or docker-compose up on server"
+          echo "This is a placeholder — configure with your deployment target."
+
+      - name: Run database migrations
+        run: |
+          echo "alembic upgrade head"
+
+      - name: Notify deployment
+        run: echo "Deployment of ${{ github.ref_name }} complete"
